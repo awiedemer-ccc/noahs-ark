@@ -1,3 +1,9 @@
+/*
+  CIS 142 - Assignment 8 (Noah's Ark)
+ August Wiedemer
+ Due December 10th, 2026
+ */
+
 #include <iostream>
 #include <ctime>
 #include <vector>
