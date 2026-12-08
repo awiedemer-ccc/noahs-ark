@@ -90,7 +90,7 @@ public:
     else if(species=="parakeet" or species == "eagle"){
       kingdom="bird";
     }
-    else if(species=="carp" or species=="goldfish"){
+    else if(species=="shark" or species=="goldfish"){
       kingdom="fish";
     }
     else{
