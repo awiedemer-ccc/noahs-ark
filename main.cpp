@@ -108,14 +108,6 @@ public:
       sex = "female";
     }
   }
-  void setSex(string s){
-    if(s=="male" or s=="female"){
-      sex = s;
-    }
-    else{
-      cout<<"ERROR: unhandled sex"<<endl;
-    }
-  }
   string getSpecies(){
     return species;
   }
