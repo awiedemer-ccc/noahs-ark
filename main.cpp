@@ -289,12 +289,15 @@ public:
       }
       //eat food if it is present
       if(iKingdom=="mammal" and kibble>0){
+        population.at(i).feed();
           kibble--;
       }
       else if(iKingdom=="bird" and birdseed>0){
+        population.at(i).feed();
         birdseed--;
       }
       else if(iKingdom=="fish" and fishfood>0){
+        population.at(i).feed();
         fishfood--;
       }
       //if food not present, animal is starving and has a chance to die
@@ -446,7 +449,7 @@ public:
           cout<<" has gone to be with the LORD."<<endl;
         }
         else{
-          cout<<" takes the way of all flesh."<<endl;
+          cout<<" has died."<<endl;
         }
       }
       cout<<"\tYou have failed in your sacred task..."<<endl;//
